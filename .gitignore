@@ -1,1 +1,29 @@
-/.metadata/
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+
+# Build outputs & caches
+target/
+bin/
+build/
+dist/
+*.class
+__pycache__/
+*.pyc
+
+# IDE & OS files
+.metadata/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Third-party libraries
+venv/
+node_modules/
